@@ -1,0 +1,13 @@
+{
+  "name": "vehicle-service",
+  "version": "1.0.0",
+  "description": "Vehicle microservice for the Vehicle Rental System",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "swagger-ui-express": "^5.0.1"
+  }
+}

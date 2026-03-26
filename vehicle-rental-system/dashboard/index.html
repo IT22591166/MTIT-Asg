@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vehicle Rental Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Vehicle Rental Dashboard</h1>
+      <p class="subtitle">All requests use the API Gateway at http://localhost:8080</p>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>Vehicles</h2>
+          <button id="refreshVehiclesBtn">Refresh Vehicles</button>
+        </div>
+        <div id="vehiclesList" class="list">Loading vehicles...</div>
+      </section>
+
+      <section class="card">
+        <h2>Create Customer</h2>
+        <form id="customerForm" class="form-grid">
+          <input type="text" id="customerName" placeholder="Name" required />
+          <input type="email" id="customerEmail" placeholder="Email" required />
+          <input type="text" id="customerPhone" placeholder="Phone" required />
+          <button type="submit">Create Customer</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Create Booking</h2>
+        <form id="bookingForm" class="form-grid">
+          <input type="number" id="bookingCustomerId" placeholder="Customer ID" required />
+          <input type="number" id="bookingVehicleId" placeholder="Vehicle ID" required />
+          <input type="date" id="bookingStartDate" required />
+          <input type="date" id="bookingEndDate" required />
+          <button type="submit">Create Booking</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Simulate Payment</h2>
+        <form id="paymentForm" class="form-grid">
+          <input type="number" id="paymentBookingId" placeholder="Booking ID" required />
+          <input type="number" step="0.01" id="paymentAmount" placeholder="Amount" required />
+          <button type="submit">Pay Now</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Response Log</h2>
+        <pre id="responseLog" class="log">Responses will appear here.</pre>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
